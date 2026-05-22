@@ -1,6 +1,13 @@
 # WorldWide News
 A web application that allows users to click on any country in the world and take a look at the most popular news articles from that country. Users can change various relevancy parameters to configure the different types of news they are interested in seeing. All news articles are sourced from the GDELT 2.0 API.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2d289cc7-28b1-4cd6-8a0c-15ccdbcadd16" />
+
+<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/893b5eb2-aab3-4a81-a7c1-aef8b18e2641" />
+
+## High Level Architecture
+<img width="524" height="448" alt="image" src="https://github.com/user-attachments/assets/deb61cdd-94f3-4603-8993-07c7c2e0f351" />
+
 ## Installation and Running
 
 ## Python (required before running the backend)
